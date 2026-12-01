@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Sweety ♡</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --cream:#f5efe6;
+    --ink:#1a1a1a;
+    --rose:#c9736b;
+    --gold:#b08d57;
+    --soft:#e8ddd0;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  body{
+    background:var(--cream);
+    color:var(--ink);
+    font-family:'Cormorant Garamond',serif;
+    overflow-x:hidden;
+  }
+  .serif{font-family:'Playfair Display',serif;}
+  .sans{font-family:'Montserrat',sans-serif;letter-spacing:2px;text-transform:uppercase;font-size:.7rem;}
+
+  /* ---------- HERO / COVER ---------- */
+  .hero{
+    min-height:100vh;
+    display:flex;flex-direction:column;justify-content:center;align-items:center;
+    text-align:center;padding:4rem 1.5rem;position:relative;
+    background:radial-gradient(circle at 50% 30%,#fbf6ee,#f0e6d8);
+  }
+  .hero .top-label{color:var(--gold);margin-bottom:1.5rem;}
+  .hero h1{
+    font-size:clamp(3.5rem,12vw,9rem);
+    line-height:.9;font-weight:900;letter-spacing:-2px;
+  }
+  .hero h1 em{color:var(--rose);font-style:italic;display:block;}
+  .hero p{
+    max-width:520px;margin:2rem auto;font-size:1.25rem;line-height:1.6;
+    color:#4a4038;font-style:italic;
+  }
+  .heart-row{
+    display:flex;flex-wrap:wrap;gap:.8rem 1.6rem;justify-content:center;
+    margin-top:2rem;font-family:'Montserrat',sans-serif;font-size:.8rem;
+    letter-spacing:1.5px;text-transform:uppercase;color:#6b5d4f;
+  }
+  .heart-row span{display:flex;align-items:center;gap:.3rem;}
+  .heart-row .h{color:var(--rose);}
+
+  /* ---------- MAGAZINE HEADER ---------- */
+  .mag-head{
+    text-align:center;padding:5rem 1.5rem 2rem;
+    border-top:1px solid var(--soft);
+  }
+  .mag-head .brand{
+    font-family:'Playfair Display',serif;font-size:clamp(2.5rem,8vw,5rem);
+    letter-spacing:8px;font-weight:900;
+  }
+  .mag-head .issue{margin-top:1rem;color:var(--gold);}
+  .mag-rule{height:1px;background:var(--ink);margin:1.5rem auto;max-width:200px;}
+
+  /* ---------- GENERIC SECTION ---------- */
+  section{padding:4rem 1.5rem;max-width:1000px;margin:0 auto;}
+  .chapter{color:var(--rose);margin-bottom:.5rem;text-align:center;}
+  .sec-title{
+    font-family:'Playfair Display',serif;font-size:clamp(2rem,6vw,3.5rem);
+    text-align:center;font-weight:700;line-height:1.1;
+  }
+  .sec-title em{font-style:italic;color:var(--rose);}
+  .sec-sub{text-align:center;max-width:560px;margin:1.2rem auto 2.5rem;
+    font-style:italic;font-size:1.15rem;color:#5a4f44;line-height:1.6;}
+
+  /* ---------- WHO'S THAT GIRL ---------- */
+  .profile-quote{
+    font-family:'Playfair Display',serif;font-style:italic;font-size:1.4rem;
+    text-align:center;line-height:1.7;max-width:700px;margin:0 auto 1.5rem;
+  }
+  .profile-body{text-align:center;max-width:640px;margin:0 auto;font-size:1.15rem;line-height:1.7;color:#4a4038;}
+
+  /* ---------- INSTAGRAM FEED ---------- */
+  .ig-feed{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.2rem;margin-top:2rem;}
+  .ig-card{background:#fff;border:1px solid var(--soft);border-radius:14px;overflow:hidden;box-shadow:0 6px 20px rgba(0,0,0,.05);}
+  .ig-img{aspect-ratio:1/1;display:flex;align-items:center;justify-content:center;
+    font-family:'Playfair Display',serif;font-size:1.1rem;color:#fff;text-align:center;padding:1rem;}
+  .ig-card:nth-child(1) .ig-img{background:linear-gradient(135deg,#e8b4a8,#c9736b);}
+  .ig-card:nth-child(2) .ig-img{background:linear-gradient(135deg,#d4b483,#b08d57);}
+  .ig-card:nth-child(3) .ig-img{background:linear-gradient(135deg,#c9a6c4,#9b6b93);}
+  .ig-card:nth-child(4) .ig-img{background:linear-gradient(135deg,#a8c4c9,#6b939b);}
+  .ig-body{padding:.9rem;}
+  .ig-user{font-family:'Montserrat',sans-serif;font-size:.72rem;font-weight:600;letter-spacing:.5px;}
+  .ig-likes{font-family:'Montserrat',sans-serif;font-size:.68rem;color:#888;margin-top:.3rem;}
+  .ig-cap{font-size:.95rem;margin-top:.4rem;color:#4a4038;line-height:1.4;}
+
+  /* ---------- THINGS ABOUT (grid) ---------- */
+  .traits{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.4rem;margin-top:2rem;}
+  .trait{background:#fff;border:1px solid var(--soft);border-radius:12px;padding:1.4rem;}
+  .trait .num{font-family:'Playfair Display',serif;font-size:1.6rem;color:var(--rose);font-weight:700;}
+  .trait h4{font-family:'Montserrat',sans-serif;font-size:.78rem;letter-spacing:1.5px;text-transform:uppercase;margin:.5rem 0 .4rem;}
+  .trait p{font-size:1.05rem;color:#5a4f44;line-height:1.4;}
+
+  /* ---------- REASONS LIST ---------- */
+  .reasons{counter-reset:r;margin-top:2rem;}
+  .reason{display:flex;gap:1.2rem;padding:1.4rem 0;border-bottom:1px solid var(--soft);align-items:flex-start;}
+  .reason .n{font-family:'Playfair Display',serif;font-size:2rem;color:var(--gold);font-weight:900;line-height:1;min-width:60px;}
+  .reason h4{font-family:'Montserrat',sans-serif;font-size:.8rem;letter-spacing:1.5px;text-transform:uppercase;margin-bottom:.4rem;}
+  .reason p{font-size:1.1rem;color:#5a4f44;line-height:1.5;}
+
+  /* ---------- LOVE LETTER ---------- */
+  .letter{
+    background:#fff;border:1px solid var(--soft);border-radius:16px;
+    padding:2.5rem;max-width:760px;margin:2rem auto 0;
+    box-shadow:0 10px 40px rgba(0,0,0,.06);position:relative;
+  }
+  .letter::before{content:"♡";position:absolute;top:-18px;left:50%;transform:translateX(-50%);
+    background:var(--rose);color:#fff;width:36px;height:36px;border-radius:50%;
+    display:flex;align-items:center;justify-content:center;font-size:1.1rem;}
+  .letter p{font-size:1.18rem;line-height:1.8;color:#3f372f;margin-bottom:1.2rem;font-style:italic;}
+  .letter .sign{text-align:right;font-family:'Playfair Display',serif;font-style:italic;font-size:1.2rem;color:var(--rose);}
+
+  /* ---------- PHOTO DUMP / PLACEHOLDERS ---------- */
+  .dump{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:.8rem;margin-top:2rem;}
+  .dump .ph{aspect-ratio:3/4;border-radius:8px;display:flex;align-items:center;justify-content:center;
+    font-family:'Playfair Display',serif;color:#fff;font-style:italic;font-size:.9rem;text-align:center;padding:.5rem;}
+  .dump .ph:nth-child(1){background:linear-gradient(135deg,#e8b4a8,#c9736b);}
+  .dump .ph:nth-child(2){background:linear-gradient(135deg,#d4b483,#b08d57);}
+  .dump .ph:nth-child(3){background:linear-gradient(135deg,#c9a6c4,#9b6b93);}
+  .dump .ph:nth-child(4){background:linear-gradient(135deg,#a8c4c9,#6b939b);}
+  .dump .ph:nth-child(5){background:linear-gradient(135deg,#d4b483,#c9736b);}
+  .dump .ph:nth-child(6){background:linear-gradient(135deg,#9b6b93,#6b939b);}
+
+  /* ---------- OUTRO ---------- */
+  .outro{
+    text-align:center;padding:6rem 1.5rem;background:radial-gradient(circle at 50% 40%,#fbf6ee,#f0e6d8);
+    border-top:1px solid var(--soft);
+  }
+  .outro .big{font-family:'Playfair Display',serif;font-size:clamp(2.8rem,10vw,6rem);line-height:.9;font-weight:900;}
+  .outro .big em{color:var(--rose);font-style:italic;display:block;}
+  .outro .tag{margin-top:2rem;color:var(--gold);}
+
+  .reveal{opacity:0;transform:translateY(30px);transition:opacity .9s ease,transform .9s ease;}
+  .reveal.show{opacity:1;transform:none;}
+
+  @media(max-width:600px){
+    .letter{padding:1.6rem;}
+    .reason .n{font-size:1.6rem;min-width:45px;}
+  }
+</style>
+</head>
+<body>
+
+<!-- ========== HERO ========== -->
+<div class="hero">
+  <span class="top-label sans">Happy Birthday · Sweety</span>
+  <h1 class="serif">Happy<br><em>Birthday</em><br>Sweety</h1>
+  <p>wishing you a day filled with love, laughter, and all the happiness your heart can hold. May this year bring you endless joy and unforgettable memories.</p>
+  <div class="heart-row">
+    <span><i class="h">❤</i> Cutie</span>
+    <span><i class="h">❤</i> Baddie 😎</span>
+    <span><i class="h">❤</i> Pretty ✨</span>
+    <span><i class="h">❤</i> My Love 🤍</span>
+    <span><i class="h">❤</i> Sunshine ☀️</span>
+    <span><i class="h">❤</i> Angel</span>
+    <span><i class="h">❤</i> Beautiful 🌸</span>
+    <span><i class="h">❤</i> Dream Girl 💫</span>
+    <span><i class="h">❤</i> Queen 👑</span>
+    <span><i class="h">❤</i> Always You</span>
+  </div>
+</div>
+
+<!-- ========== MAG HEADER ========== -->
+<div class="mag-head reveal">
+  <div class="brand">VOGUE</div>
+  <div class="issue sans">Issue No. 2026 · Birthday Special Edition</div>
+  <div class="mag-rule"></div>
+  <div class="sans" style="color:#6b5d4f;">Sweetytimeless and Beautiful · The Story of Sweety</div>
+</div>
+
+<!-- ========== WHO'S THAT GIRL ========== -->
+<section class="reveal">
+  <div class="chapter sans">Chapter 01 · Spotlight</div>
+  <h2 class="sec-title">Who's <em>that girl?</em></h2>
+  <p class="profile-quote">"The girl with the sweetest smile, the most captivating eyes, and the gentlest soul in this whole world."</p>
+  <p class="profile-body">She turns every simple second into pure magic, radiating warmth, innocence, and unmatched grace. My favourite person, my happy place, and the girl who has my whole heart. An angel was born—and I am the luckiest guy alive to call you mine. Happy Birthday, Sweety!</p>
+</section>
+
+<!-- ========== INSTAGRAM ========== -->
+<section class="reveal">
+  <div class="chapter sans">The Instagram Queen</div>
+  <h2 class="sec-title">Instagram <em>girl</em></h2>
+  <p class="sec-sub">@sweety_angel · 24.10K followers</p>
+  <div class="ig-feed">
+    <div class="ig-card">
+      <div class="ig-img">birthday celebrations begin ✨</div>
+      <div class="ig-body">
+        <div class="ig-user">sweety_angel</div>
+        <div class="ig-likes">2,410 likes · 520 comments</div>
+        <div class="ig-cap">with my favourite person ♡</div>
+      </div>
+    </div>
+    <div class="ig-card">
+      <div class="ig-img">keeping each other smiling 🤍</div>
+      <div class="ig-body">
+        <div class="ig-user">sweety_angel</div>
+        <div class="ig-likes">2,890 likes · 642 comments</div>
+        <div class="ig-cap">always 🤍</div>
+      </div>
+    </div>
+    <div class="ig-card">
+      <div class="ig-img">birthday eve vibes 💫</div>
+      <div class="ig-body">
+        <div class="ig-user">sweety_angel</div>
+        <div class="ig-likes">3,514 likes · 1,024 comments</div>
+        <div class="ig-cap">my heart is full</div>
+      </div>
+    </div>
+    <div class="ig-card">
+      <div class="ig-img">pure smiles & grace ♡</div>
+      <div class="ig-body">
+        <div class="ig-user">sweety_angel</div>
+        <div class="ig-likes">3,120 likes · 815 comments</div>
+        <div class="ig-cap">celebrating life</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== THINGS ABOUT ========== -->
+<section class="reveal">
+  <div class="chapter sans">Get to know my sweetest girl</div>
+  <h2 class="sec-title">Things About <em>Sweety</em></h2>
+  <p class="sec-sub">"Being with you makes every ordinary day feel like the sweetest dream come true."</p>
+  <div class="traits">
+    <div class="trait"><div class="num">01</div><h4>Mesmerizing Eyes</h4><p>I could get lost in them forever.</p></div>
+    <div class="trait"><div class="num">02</div><h4>Sweetest Smile</h4><p>Melts away all my stress in a second.</p></div>
+    <div class="trait"><div class="num">03</div><h4>Graceful Dancer</h4><p>Dancing to Maula Mere so beautifully.</p></div>
+    <div class="trait"><div class="num">04</div><h4>Traditional Charm</h4><p>Looks like an angel in saree & lehenga.</p></div>
+    <div class="trait"><div class="num">05</div><h4>Her Silver Jhumkas</h4><p>The cute chime every time she turns.</p></div>
+    <div class="trait"><div class="num">06</div><h4>Nose Ring Glow</h4><p>That tiny sparkle made just for her.</p></div>
+    <div class="trait"><div class="num">07</div><h4>Cute Giggles</h4><p>Her infectious laugh that makes my day.</p></div>
+    <div class="trait"><div class="num">08</div><h4>Purest Soul</h4><p>Caring, genuine, and so full of love.</p></div>
+    <div class="trait"><div class="num">09</div><h4>My Safe Place</h4><p>Her voice brings me instant peace.</p></div>
+    <div class="trait"><div class="num">10</div><h4>My Forever Crush</h4><p>Falling more in love every single day.</p></div>
+    <div class="trait"><div class="num">11</div><h4>Sweet 15 Magic</h4><p>Growing more gorgeous year after year.</p></div>
+    <div class="trait"><div class="num">12</div><h4>Forever Mine</h4><p>Held in my heart today and always.</p></div>
+  </div>
+</section>
+
+<!-- ========== 5 REASONS ========== -->
+<section class="reveal">
+  <div class="chapter sans">5 reasons you own my heart</div>
+  <h2 class="sec-title">Why you are the <em>love of my life</em></h2>
+  <div class="reasons">
+    <div class="reason"><div class="n">01</div><div><h4>Your Radiant Smile</h4><p>The way your face lights up whenever we talk, making my entire day brighter.</p></div></div>
+    <div class="reason"><div class="n">02</div><div><h4>Your Pure Heart</h4><p>The sweetest, most caring soul who understands me better than anyone ever could.</p></div></div>
+    <div class="reason"><div class="n">03</div><div><h4>Your Unmatched Grace</h4><p>From your gorgeous looks to your sweet selfies, you leave me in awe.</p></div></div>
+    <div class="reason"><div class="n">04</div><div><h4>Our Sweet Talks</h4><p>Late night laughs, whispering dreams, and all the silly moments only we share.</p></div></div>
+    <div class="reason"><div class="n">05</div><div><h4>Just Being My Sweety</h4><p>No one in this world compares to you. You are my princess, my love, and my world.</p></div></div>
+  </div>
+</section>
+
+<!-- ========== PHOTO DUMP ========== -->
+<section class="reveal">
+  <div class="chapter sans">Chapter 03 · Polaroid Archive</div>
+  <h2 class="sec-title">Photo <em>Dump</em></h2>
+  <p class="sec-sub">Collection of little moments</p>
+  <div class="dump">
+    <div class="ph">candid laughs</div>
+    <div class="ph">golden times</div>
+    <div class="ph">unforgettable</div>
+    <div class="ph">best vibes</div>
+    <div class="ph">forever & always</div>
+    <div class="ph">little memories</div>
+  </div>
+</section>
+
+<!-- ========== LOVE LETTER ========== -->
+<section class="reveal">
+  <div class="chapter sans">Chapter 04 · A Love Letter To You</div>
+  <h2 class="sec-title">To my sweet <em>Sweety</em></h2>
+  <div class="letter">
+    <p>Happy Birthday to the prettiest, sweetest girl in the universe! Watching you step into this new chapter makes me realize just how lucky I am to have you by my side. You bring so much peace, pure joy, and warmth into my world.</p>
+    <p>Every time you smile, every time you laugh, and every time I look into your eyes, I fall in love with you all over again. I promise to always protect that beautiful smile, support your dreams, and cherish you through every single chapter ahead.</p>
+    <p class="sign">With all my love & heart,<br>Your Boyfriend ♡</p>
+  </div>
+</section>
+
+<!-- ========== OUTRO ========== -->
+<div class="outro reveal">
+  <span class="chapter sans" style="display:block;margin-bottom:1rem;">Cheers to forever with you</span>
+  <div class="big serif">Happy<br><em>Birthday</em><br>Sweety</div>
+  <div class="tag sans">Written with love · Forever & always yours</div>
+</div>
+
+<script>
+  // Scroll reveal animation
+  const els = document.querySelectorAll('.reveal');
+  const io = new IntersectionObserver((entries)=>{
+    entries.forEach(e=>{
+      if(e.isIntersecting){ e.target.classList.add('show'); io.unobserve(e.target); }
+    });
+  },{threshold:0.12});
+  els.forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
